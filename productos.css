@@ -1,0 +1,242 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f6f9; 
+    color: #333;
+}
+
+
+.ev-navbar {
+    background: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+}
+
+.ev-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 24px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.ev-logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain; 
+}
+
+.ev-logo span {
+    color: #00d26a;
+}
+
+.ev-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.ev-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.ev-menu a:hover,
+.ev-menu a.activo {
+    color: #00d26a;
+}
+
+
+
+.ev-btn-login {
+    border: 1px solid #00d26a;
+    color: #00d26a;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.ev-btn-login:hover {
+    background-color: #00d26a;
+    color: white;
+}
+
+
+.products-hero {
+    height: 45vh; 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+    
+  
+    background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), 
+                      url('https://cdn.pixabay.com/photo/2022/01/16/23/15/car-6943487_1280.jpg'); 
+                      
+    
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+}
+
+.products-hero .hero-title {
+    font-family: 'Orbitron', sans-serif; 
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.products-hero .hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: #e0e0e0;
+}
+
+.section-products {
+    max-width: 1300px;
+    margin: -55px auto 60px auto; 
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px;
+}
+
+.product-card {
+    background: #fff;
+    border: 1px solid #eaeaea;
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.product-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.product-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #00cc66; 
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.product-price {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #00cc66; 
+    margin: 15px 0;
+}
+
+.product-desc {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.btn-product {
+    background-color: #00e676; 
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s ease;
+}
+
+.btn-product:hover {
+    background-color: #00b359;
+}
+
+
+.ev-footer-simple {
+    background-color: #0a0a0a;
+    color: #555;
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 0.85rem;
+    border-top: 1px solid #111;
+}
+
+.ev-whatsapp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.ev-whatsapp:hover {
+    transform: scale(1.1);
+}
+
+.toast-alert {
+    position: fixed;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: bottom 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.toast-alert.show {
+    bottom: 30px;
+}
